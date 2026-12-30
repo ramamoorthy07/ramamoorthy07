@@ -75,6 +75,17 @@ class RamamoorthyS:
 
 ---
 
+## 🚀 Featured projects
+
+| Project | What it does |
+|:---|:---|
+| [PayPilot](https://github.com/ramamoorthy07/paypal-hackathon-ai) | AI freelancer payment agent: chat to a local invoice draft, human confirm, then PayPal sandbox invoicing and status tracking. |
+| [Multi-agent market research](https://github.com/ramamoorthy07/Multi-Agent-Market-Research-and-Use-Case-Generation-System) | CrewAI + Streamlit system that researches a company and generates AI/ML use cases. |
+| [Document Analysis App](https://github.com/ramamoorthy07/Document_Analysis_App) | OCR + NLP pipeline that extracts, validates, and structures text from scanned PDFs. |
+| [AgentNeo](https://github.com/ramamoorthy07/AgentNeo) | Python SDK for agent tracing, monitoring, and evaluation, with a self-hosted dashboard. |
+
+---
+
 ## 📊 GitHub Stats
 
 <div align="center">
